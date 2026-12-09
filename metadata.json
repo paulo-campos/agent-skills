@@ -27,6 +27,11 @@
       "name": "vercel-deploy-notification",
       "path": "skills/vercel-deploy-notification/SKILL.md",
       "description": "Automatically deploys to Vercel with Discord notifications via GitHub Actions. Includes setup wizard, staging/production routing, and troubleshooting."
+    },
+    {
+      "name": "plan-workflow",
+      "path": "skills/plan-workflow/SKILL.md",
+      "description": "Use when creating or executing an implementation plan tied to a GitHub issue. Creates docs/plans/<issue>-<slug>.md once the solution is fully decided, and executes that plan step by step with one commit per step, deleting the plan file at the end."
     }
   ]
 }
